@@ -60,3 +60,7 @@ uv run ruff format src/ tests/
 - Add dependencies without justification in the PR description
 - Implement features not specified in the assigned issue
 - Use `gh release create`; bump `pyproject.toml` version, GPG-sign the tag `v*.*.*`, and push -- the workflow publishes to PyPI and MCP Registry
+
+## Issues and pull requests
+
+Before writing an issue or PR body, run `gh repo view --json issueTemplates,pullRequestTemplates` and fill in every heading of the matching template. Issue templates are inherited from [clouatre-labs/.github](https://github.com/clouatre-labs/.github); only the PR template is local.

@@ -259,3 +259,7 @@ Commit `demo.tape`, `math_demo.py`, and the updated `demo.gif` together.
 ## Code of Conduct
 
 This project adheres to the [Contributor Covenant Code of Conduct](CODE_OF_CONDUCT.md). By participating, you are expected to uphold this code. Please report unacceptable behavior to <hugues+mcp-coc@linux.com>.
+
+## Issue and PR templates
+
+GitHub fills in the template when you open an issue or pull request in the browser. From the command line, run `gh repo view --json issueTemplates,pullRequestTemplates` first, because `--body` and `--body-file` apply no template. Issue templates are inherited from [clouatre-labs/.github](https://github.com/clouatre-labs/.github); only the PR template is local.
