@@ -114,8 +114,8 @@ See [CI/CD Workflow](https://github.com/clouatre-labs/math-mcp-learning-server/b
 
 ## Code Review
 
-All pull requests require at least one approving review before merge. This is enforced by
-branch protection on `main`.
+A maintainer reviews and merges every pull request. Branch protection on `main` requires the
+`CI Result` and `DCO` checks to pass; it does not require an approving review.
 
 Reviewer checklist:
 
